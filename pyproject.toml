@@ -1,0 +1,15 @@
+[project]
+name = "coffee-finding-flask"
+version = "0.1.0"
+description = "A small Flask app that lists cafes from a SQLite database."
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+  "flask>=2.0",
+  "requests>=2.28",
+]
+
+[dependency-groups]
+dev = [
+  "pytest>=8.0",
+]
